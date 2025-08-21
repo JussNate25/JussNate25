@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Nate 👋
 
-<!--
-**JussNate25/JussNate25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a beginner developer exploring **web development** and **open source**.  
+Currently learning **JavaScript, Node.js, and GitHub** to build my portfolio.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Tech I'm Learning
+- HTML, CSS, JavaScript  
+- Node.js & Express  
+- Git & GitHub  
+
+---
+
+### 🌱 Goals
+- Build and share beginner-friendly projects  
+- Contribute to open-source  
+- Grow as a developer step by step  
+
+---
+
+### 📂 Featured Projects
+- [Todo Vanilla](https://github.com/JussNate25/todo-vanilla) – simple todo app with HTML, CSS, JS  
+- [Simple Node API](https://github.com/JussNate25/simple-node-api) – beginner REST API with Node.js  
+
+---
+
+### 📫 Connect with Me
+- GitHub: [@JussNate25](https://github.com/JussNate25)
